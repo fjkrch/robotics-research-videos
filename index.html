@@ -1,15 +1,17 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self' https://fjkrch.github.io; style-src 'self'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>Physical Unitree G1 · Chayanin Chamachot</title>
-<link rel="stylesheet" href="style.css"><link rel="icon" href="icon.svg"></head>
-<body><header><a href="index.html"><span class="dot"></span>Chayanin Chamachot</a><span>Robotics &amp; computer vision</span><a class="jump" href="#films">All films ↓</a></header>
-<main><article>
-<div class="meta">MIT Media Lab and Bangkok Bank · Technical lead</div>
-<h1>From dancer to robot</h1>
-<video  controls playsinline muted preload="metadata" aria-label="Physical Unitree G1" poster="media/real-g1.jpg" src="https://fjkrch.github.io/robotics-ai-coding-challenge-demo/docs/demos/street-real-g1.mp4"></video>
-<div class="sub"><span>Film 01 / 07 &nbsp; · &nbsp; 00:14</span><span>Unmute for audio</span></div>
-<p>Watch the right panel as the G1 shifts its weight to step sideways. The overhead tether supports the robot during this physical test. The other panels show the dancer and the reference motion.</p><a class="out" href="https://fjkrch.github.io/robotics-ai-coding-challenge-demo/docs/demos/?v=3">Watch all three G1 films ↗</a></article>
-<aside id="films"><h2>All films</h2><nav aria-label="Films"><a aria-current="page" href="index.html"><img src="media/real-g1.jpg" width="108" height="61" alt=""><span><b>Physical Unitree G1</b><small>Robotics AI Coding Challenge</small></span><time>00:14</time></a><a href="simulation.html"><img src="media/simulation.jpg" width="108" height="61" alt=""><span><b>G1 in MuJoCo</b><small>Robotics AI Coding Challenge</small></span><time>00:22</time></a><a href="evaluation.html"><img src="media/evaluation.jpg" width="108" height="61" alt=""><span><b>Six environments</b><small>Robotics AI Coding Challenge</small></span><time>00:26</time></a><a href="twin.html"><img src="media/twin.jpg" width="108" height="61" alt=""><span><b>Dual-arm digital twin</b><small>VAAM  /  MuJoCo</small></span><time>00:08</time></a><a href="openarm.html"><img src="media/openarm.jpg" width="108" height="61" alt=""><span><b>OpenArm teleoperation</b><small>VAAM  /  Hardware</small></span><time>00:27</time></a><a href="gripper.html"><img src="media/gripper.jpg" width="108" height="61" alt=""><span><b>Before the Gripper Closes</b><small>VAAM  /  Research</small></span><time>00:15</time></a><a href="handshape.html"><img src="media/handshape.jpg" width="108" height="61" alt=""><span><b>Handshape recognition</b><small>CVPR 2026  /  Workshop</small></span><time>02:33</time></a></nav></aside></main>
-<script>const v=document.querySelector("video"),quiet=matchMedia("(prefers-reduced-motion: reduce)").matches;
-v.addEventListener("volumechange",()=>{const t=document.querySelector(".sub span:last-child"); if(t.textContent!=="Silent")t.textContent=v.muted||!v.volume?"Unmute for audio":"Audio on"});if(!quiet) v.play().catch(()=>{});v.addEventListener("ended",()=>{if (!quiet)location.assign("simulation.html")})</script></body></html>
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Video portfolio · Chayanin Chamachot</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css?v=3"></head>
+<body><header><b>Chayanin Chamachot</b><span>Video portfolio</span></header>
+<main><h1>Robotics &amp; computer vision</h1><div class="cards"><a href="g1.html" class="card feature">
+ <span class="cover"><img src="media/real-g1.jpg" alt=""><time>3 videos</time></span>
+ <div><div class="category">MIT Media Lab and Bangkok Bank</div><h2>Robotics AI Coding Challenge</h2><p>Watch the real G1 perform, compare its simulated motion and see one controller tested in six environments.</p><span class="watch">Watch the G1 project</span></div></a><a href="twin.html" class="card">
+ <span class="cover"><img src="media/twin.jpg" alt=""><time>00:08</time></span>
+ <div><div class="category">VAAM · MuJoCo simulation</div><h2>Dual-arm digital twin</h2></div></a><a href="openarm.html" class="card">
+ <span class="cover"><img src="media/openarm.jpg" alt=""><time>00:27</time></span>
+ <div><div class="category">VAAM · Hardware</div><h2>OpenArm teleoperation</h2></div></a><a href="gripper.html" class="card">
+ <span class="cover"><img src="media/gripper.jpg" alt=""><time>00:15</time></span>
+ <div><div class="category">VAAM · Research</div><h2>Before the Gripper Closes</h2></div></a><a href="handshape.html" class="card">
+ <span class="cover"><img src="media/handshape.jpg" alt=""><time>02:33</time></span>
+ <div><div class="category">CVPR 2026 · Workshop talk</div><h2>Handshape recognition</h2></div></a></div></main></body></html>
