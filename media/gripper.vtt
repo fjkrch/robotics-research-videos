@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+A vision-language-action policy
+proposes robot commands.
+
+00:00:04.000 --> 00:00:07.000
+A refusal head checks a grasp
+before closure.
+
+00:00:07.000 --> 00:00:09.700
+These simulations illustrate the concept.
+
+00:00:09.700 --> 00:00:12.000
+The policy continues on the left.
+
+00:00:12.000 --> 00:00:15.380
+A proposed close is blocked
+on the right.

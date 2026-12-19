@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.200
+[Simulation with scripted controller input]
+
+00:00:01.200 --> 00:00:02.700
+[The left arm reaches and closes its gripper.]
+
+00:00:02.700 --> 00:00:04.200
+[The right arm repeats the action.]
+
+00:00:04.200 --> 00:00:06.300
+[Workbench view. The arms move together.]
+
+00:00:06.300 --> 00:00:07.960
+[Both grippers open and the arms return.]

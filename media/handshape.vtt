@@ -1,0 +1,121 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Hi, I am Chayanin Chamachot, an undergraduate
+researcher at Chulalongkorn University.
+
+00:00:05.000 --> 00:00:10.000
+This is our work on geometry-aware metric
+learning for cross-lingual few-shot
+
+00:00:10.000 --> 00:00:15.000
+fingerspelling recognition
+on static hand keypoints.
+
+00:00:15.000 --> 00:00:19.000
+Most of the 300-plus sign languages
+
+00:00:19.000 --> 00:00:24.500
+lack the large labeled datasets
+that recognition systems need.
+
+00:00:24.500 --> 00:00:29.000
+Few-shot transfer could help,
+but raw keypoints are sensitive
+
+00:00:29.000 --> 00:00:31.500
+to camera angle and hand scale.
+
+00:00:31.500 --> 00:00:36.400
+This destabilizes the few examples we have.
+
+00:00:36.400 --> 00:00:42.000
+The key idea is that we convert
+21 hand keypoints
+
+00:00:42.000 --> 00:00:46.000
+into 20 inter-joint angles.
+
+00:00:46.000 --> 00:00:50.500
+These are invariant to rotation,
+translation and scale.
+
+00:00:50.500 --> 00:00:57.000
+So the features stay the same across
+cameras without normalization.
+
+00:00:57.000 --> 00:01:02.000
+The pipeline is simple.
+MediaPipe extracts keypoints.
+
+00:01:02.000 --> 00:01:06.000
+We use a 128-dimensional embedding
+
+00:01:06.000 --> 00:01:09.600
+and a prototypical network to classify
+by nearest prototype.
+
+00:01:09.600 --> 00:01:16.000
+The encoder has just 105,000 parameters
+and runs on a CPU.
+
+00:01:16.000 --> 00:01:21.000
+For the dataset, we test
+four diverse alphabets.
+
+00:01:21.000 --> 00:01:25.000
+First, American Sign Language.
+Second, LIBRAS.
+
+00:01:25.000 --> 00:01:28.000
+The other two are Arabic and Thai.
+
+00:01:28.000 --> 00:01:33.000
+We use a five-way, K-shot protocol
+over 600 episodes.
+
+00:01:33.000 --> 00:01:39.000
+Within domains, angles beat raw
+coordinates by up to 25 points.
+
+00:01:39.000 --> 00:01:43.000
+The biggest gains are on Arabic and LIBRAS.
+
+00:01:43.000 --> 00:01:50.000
+Only on American Sign Language, the largest
+set, does combining angles and coordinates win.
+
+00:01:50.000 --> 00:01:55.000
+The cross-lingual transfer results
+are where it shines.
+
+00:01:55.000 --> 00:02:00.000
+Angles beat raw coordinates by 17 points
+from American Sign Language to Arabic.
+
+00:02:00.000 --> 00:02:05.000
+On Thai, transfer even exceeds
+the within-domain result.
+
+00:02:05.000 --> 00:02:11.000
+Removing normalization hurts raw coordinates
+but barely affects angles.
+
+00:02:11.000 --> 00:02:16.000
+In conclusion, SO(3)-invariant angle features
+
+00:02:16.000 --> 00:02:21.000
+reduce domain shift and enable transfer
+that often beats within-domain accuracy
+
+00:02:21.000 --> 00:02:24.000
+with a tiny model.
+
+00:02:24.000 --> 00:02:26.600
+Continuous sign language is the next step.
+
+00:02:26.600 --> 00:02:28.500
+Thank you for listening.
+
+00:02:28.500 --> 00:02:32.650
+If you have questions, you can email me.
