@@ -2,9 +2,11 @@
 
 [Open the five projects](https://fjkrch.github.io/robotics-research-videos/)
 
-## Robotics AI Coding Challenge
+## Robotics AI Coding Challenge · Thai dance on a Unitree G1
 
-Choose a view on the G1 project page. Playback stops when the selected film ends.
+As technical lead, I designed and built the entire evaluation system for this Thai dance challenge, organized by MIT Media Lab and Bangkok Bank. Ten teams submitted controllers for a Unitree G1 humanoid.
+
+I converted dance videos into reference movements for the G1, built the AWS submission portal and wrote the MuJoCo scoring software. I designed 24 trials per controller across six environments and four starting poses. Controllers needed at least 18 completed trials and organizer approval to be eligible for the live final.
 
 ### [Physical Unitree G1](https://fjkrch.github.io/robotics-research-videos/g1.html) · 00:14
 
@@ -20,9 +22,9 @@ One controller follows the same Street routine in six MuJoCo environments. Compa
 
 ## Teleoperation and computer vision
 
-### [Dual-arm digital twin](https://fjkrch.github.io/robotics-research-videos/twin.html) · 00:08
+### [Parallel mechanism control](https://fjkrch.github.io/robotics-research-videos/twin.html) · 00:04
 
-Scripted Quest test inputs move each simulated arm and close each gripper in turn. The camera then switches to the workbench as both arms move together. This is a simulation replay with no live operator or motors connected.
+I built a MuJoCo model of two robot arms with parallel shoulder and wrist mechanisms. In this simulation, scripted Quest inputs move one arm and close its gripper, then repeat the action on the other side.
 
 ### [OpenArm teleoperation](https://fjkrch.github.io/robotics-research-videos/openarm.html) · 00:27
 

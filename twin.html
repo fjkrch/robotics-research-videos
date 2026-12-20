@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self' https://fjkrch.github.io; style-src 'self'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>Dual-arm digital twin · Chayanin Chamachot</title>
+<title>Parallel mechanism control · Chayanin Chamachot</title>
 <link rel="stylesheet" href="style.css?v=3"><link rel="icon" href="icon.svg"></head>
 <body class="detail"><header><a class="home" href="./">Chayanin Chamachot</a><a class="back" href="./">All projects ↗</a></header>
 <main><article>
-<div class="meta">VAAM · Parallel mechanism teleoperation</div>
-<h1>Two arms, independent control</h1>
-<video  controls playsinline muted preload="metadata" aria-label="Dual-arm digital twin" poster="media/twin.jpg" src="media/twin.mp4"><track kind="captions" label="English" srclang="en" src="media/twin.vtt"></video>
-<div class="sub"><span>Dual-arm digital twin &nbsp; · &nbsp; 00:08</span><span>Silent</span></div>
-<p>Scripted Quest test inputs move each simulated arm and close each gripper in turn. The camera then switches to the workbench as both arms move together. This is a simulation replay with no live operator or motors connected.</p></article>
+<div class="meta">VAAM · Parallel mechanism control</div>
+<h1>Controlling each arm independently</h1>
+<video  controls playsinline muted preload="metadata" aria-label="Dual-arm digital twin" poster="media/twin.jpg" src="media/twin.mp4?v=2"><track kind="captions" label="English" srclang="en" src="media/twin.vtt?v=2"></video>
+<div class="sub"><span>MuJoCo simulation &nbsp; · &nbsp; 00:04</span><span>Silent</span></div>
+<p>I built a MuJoCo model of two robot arms with parallel shoulder and wrist mechanisms. In this simulation, scripted Quest inputs move one arm and close its gripper, then repeat the action on the other side.</p></article>
 </main>
 <script>const v=document.querySelector("video"),quiet=matchMedia("(prefers-reduced-motion: reduce)").matches;
 v.addEventListener("volumechange",()=>{const t=document.querySelector(".sub span:last-child"); if(t.textContent!=="Silent")t.textContent=v.muted||!v.volume?"Unmute for audio":"Audio on"});if(!quiet) v.play().catch(()=>{});</script></body></html>
